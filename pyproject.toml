@@ -1,0 +1,13 @@
+[project]
+name = "google-maps-scraper"
+version = "0.1.0"
+description = "Scrape Google Maps restaurant data using the official Places API with adaptive grid search"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+scrape = "google_maps_scraper:main"
